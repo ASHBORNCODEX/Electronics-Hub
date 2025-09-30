@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+{% extends 'DashBoard.html' %}
+{% block content %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div class="col-md-12">
+                <!--begin::Quick Example-->
+                <div class="card card-primary card-outline mb-4">
+                  <!--begin::Header-->
+                  <div class="card-header"><div class="card-title">Add Product</div></div>
+                  <!--end::Header-->
+                  <!--begin::Form-->
+                  <form method="post" action="{% url 'save_product' %}" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    <!--begin::Body-->
+                      <div class="col-md-12 card-body " >
+                          <label for="validationCustom04" class="form-label">Category<span class="required-indicator sr-only"> (required)</span></label>
+                          <select class="form-select" id="validationCustom04" name="c_name" >
+                              {% for i in category %}
+                            <option>{{i.Category_Name}}</option>
+                              {% endfor %}
+                          </select>
+
+                        </div>
+                    <div class="card-body">
+                      <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Product Name</label>
+                        <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" name = "p_name">
+                      </div>
+                      <div class="mb-3">
+                        <label for="exampleInputDescription1" class="form-label">Product Description</label>
+                        <input type="text" class="form-control" id="exampleInputDescription1" name = "p_description">
+                      </div>
+                        <div class="mb-3">
+                        <label for="exampleInputPrice1" class="form-label">Product Price</label>
+                        <input type="number" class="form-control" id="exampleInputPrice1" name = "price">
+                      </div>
+                      <div class="mb-3">
+                        <label class="form-label" for="inputGroupFile02">Upload Category Image</label>
+                        <input type="file" class="form-control" id="inputGroupFile02" name = "p_image">
+
+                      </div>
+
+                    </div>
+                    <!--end::Body-->
+                    <!--begin::Footer-->
+                    <div class="card-footer">
+                      <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                    <!--end::Footer-->
+                  </form>
+                  <!--end::Form-->
+                </div>
+                <!--end::Quick Example-->
+
+</body>
+</html>
+{% endblock %}
