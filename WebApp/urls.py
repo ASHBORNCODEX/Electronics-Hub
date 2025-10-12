@@ -36,7 +36,7 @@ urlpatterns=[
 
 
 
-
+    path('subscribe/', views.subscribe_newsletter, name='subscribe_newsletter'),
     path('cart_page/' , views.cart_page,name="cart_page"),
 
 ]

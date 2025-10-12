@@ -1,484 +1,322 @@
 <!DOCTYPE html>
 {% load static %}
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>eElectronics - HTML eCommerce Template</title>
+    <title>eElectronics - Product Details</title>
 
     <!-- Google Fonts -->
-    <link href='http://fonts.googleapis.com/css?family=Titillium+Web:400,200,300,700,600' rel='stylesheet'
-        type='text/css'>
-    <link href='http://fonts.googleapis.com/css?family=Roboto+Condensed:400,700,300' rel='stylesheet' type='text/css'>
-    <link href='http://fonts.googleapis.com/css?family=Raleway:400,100' rel='stylesheet' type='text/css'>
+    <link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,200,300,700,600" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:400,700,300" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:400,100" rel="stylesheet">
 
     <!-- Bootstrap -->
-    <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{% static 'web/css/owl.carousel.css' %}">
     <link rel="stylesheet" href="{% static 'web/style.css' %}">
     <link rel="stylesheet" href="{% static 'web/css/responsive.css' %}">
 
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!-- HTML5 shim and Respond.js for IE8 support -->
     <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
     <![endif]-->
 </head>
-
 <body>
 
-    <div class="header-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-8">
-                    <div class="user-menu">
-                        <div style="display: flex; align-items: center;">
-    <!-- Logo on the left -->
-    <div style="margin-right: 40px;">
-      <a href="{% url 'admin_login_page' %}"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-android2" viewBox="0 0 16 16">
-  <path d="m10.213 1.471.691-1.26q.069-.124-.048-.192-.128-.057-.195.058l-.7 1.27A4.8 4.8 0 0 0 8.005.941q-1.032 0-1.956.404l-.7-1.27Q5.281-.037 5.154.02q-.117.069-.049.193l.691 1.259a4.25 4.25 0 0 0-1.673 1.476A3.7 3.7 0 0 0 3.5 5.02h9q0-1.125-.623-2.072a4.27 4.27 0 0 0-1.664-1.476ZM6.22 3.303a.37.37 0 0 1-.267.11.35.35 0 0 1-.263-.11.37.37 0 0 1-.107-.264.37.37 0 0 1 .107-.265.35.35 0 0 1 .263-.11q.155 0 .267.11a.36.36 0 0 1 .112.265.36.36 0 0 1-.112.264m4.101 0a.35.35 0 0 1-.262.11.37.37 0 0 1-.268-.11.36.36 0 0 1-.112-.264q0-.154.112-.265a.37.37 0 0 1 .268-.11q.155 0 .262.11a.37.37 0 0 1 .107.265q0 .153-.107.264M3.5 11.77q0 .441.311.75.311.306.76.307h.758l.01 2.182q0 .414.292.703a.96.96 0 0 0 .7.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h1.343v2.182q0 .414.292.703a.97.97 0 0 0 .71.288.97.97 0 0 0 .71-.288.95.95 0 0 0 .292-.703v-2.182h.76q.436 0 .749-.308.31-.307.311-.75V5.365h-9zm10.495-6.587a.98.98 0 0 0-.702.278.9.9 0 0 0-.293.685v4.063q0 .406.293.69a.97.97 0 0 0 .702.284q.42 0 .712-.284a.92.92 0 0 0 .293-.69V6.146a.9.9 0 0 0-.293-.685 1 1 0 0 0-.712-.278m-12.702.283a1 1 0 0 1 .712-.283q.41 0 .702.283a.9.9 0 0 1 .293.68v4.063a.93.93 0 0 1-.288.69.97.97 0 0 1-.707.284 1 1 0 0 1-.712-.284.92.92 0 0 1-.293-.69V6.146q0-.396.293-.68"/>
-</svg></a>
-    </div>
-                      <ul style="display: flex; gap: 15px; list-style: none; margin: 0; padding: 0;">
-        <li><a href="#" style="text-decoration: none" ><i class="fa fa-user"></i> My Account</a></li>
-        <li><a href="#" style="text-decoration: none"><i class="fa fa-heart"></i> Wishlist</a></li>
-        <li><a href="cart.html" style="text-decoration: none"><i class="fa fa-user"></i> My Cart</a></li>
-        <li><a href="checkout.html" style="text-decoration: none"><i class="fa fa-user"></i> Checkout</a></li>
-        {% if request.session.Name %}
-            <li><a href="{% url 'user_logout' %}" style="text-decoration: none"><i class="fa fa-user"></i> Welcome {{request.session.Name}}</a></li>
-        {% else %}
-            <li><a href="{% url 'sign_in' %}" style="text-decoration: none"><i class="fa fa-user"></i> Click here to Login</a></li>
-            <li><a href="{% url 'sign_up' %}"  style="text-decoration: none"><i class="fa fa-user"></i> Click here to register</a></li>
-        {% endif %}
-    </ul>
-                    </div>
-                </div>
-
-
-            </div>
-        </div>
-    </div> <!-- End header area -->
-
-    <div class="site-branding-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-6">
-                    <div class="logo">
-                        <h1><a href="index.html">e<span>Electronics</span></a></h1>
-                    </div>
-                </div>
-
-               <div class="col-sm-6">
-                    <div class="shopping-item">
-                        <a href="{% url 'cart_page' %}">Cart -  <i class="fa fa-shopping-cart"></i>  [{{cart_total}}]</a>
-                    </div>
+<!-- Header Area -->
+<div class="header-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <div class="user-menu">
+                    <ul>
+                        <li><a href="{% url 'admin_login_page' %}"><i class="fa fa-cogs"></i> Admin</a></li>
+                        <li><a href="#"><i class="fa fa-user"></i> My Account</a></li>
+                        <li><a href="#"><i class="fa fa-heart"></i> Wishlist</a></li>
+                        <li><a href="{% url 'cart_page' %}"><i class="fa fa-shopping-cart"></i> My Cart</a></li>
+                        <li><a href="{% url 'check_out_page' %}"><i class="fa fa-credit-card"></i> Checkout</a></li>
+                        {% if request.session.Name %}
+                        <li><a href="{% url 'user_logout' %}"><i class="fa fa-user"></i> Welcome {{ request.session.Name
+                            }}</a></li>
+                        {% else %}
+                        <li><a href="{% url 'sign_in' %}"><i class="fa fa-sign-in"></i> Login</a></li>
+                        <li><a href="{% url 'sign_up' %}"><i class="fa fa-user-plus"></i> Register</a></li>
+                        {% endif %}
+                    </ul>
                 </div>
             </div>
-        </div>
-    </div> <!-- End site branding area -->
-
-    <div class="mainmenu-area">
-        <div class="container">
-            <div class="row">
-                <div class="navbar-header">
-                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                        <span class="sr-only">Toggle navigation</span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                        <span class="icon-bar"></span>
-                    </button>
-                </div>
-                <div class="navbar-collapse collapse">
-                      <ul class="nav navbar-nav">
-                        <li ><a href="{% url 'home' %}">Home</a></li>
-                        <li class="active"><a href="{% url 'all_product' %}">Products</a></li>
-                        <li><a href="{% url 'cart_page' %}">Cart</a></li>
-                        <li><a href="{% url 'check_out_page' %}">Checkout</a></li>
-                        <li><a href="{% url 'all_category' %}">Category</a></li>
-                        <li><a href="{% url 'contact_page' %}">Contact</a></li>
+            <div class="col-md-4">
+                <div class="header-right">
+                    <ul class="list-unstyled list-inline">
+                        <li class="dropdown dropdown-small">
+                            <a data-toggle="dropdown" data-hover="dropdown" class="dropdown-toggle" href="#">
+                                <span class="key">currency :</span>
+                                <span class="value">USD </span>
+                                <b class="caret"></b>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">USD</a></li>
+                                <li><a href="#">INR</a></li>
+                                <li><a href="#">GBP</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown dropdown-small">
+                            <a data-toggle="dropdown" data-hover="dropdown" class="dropdown-toggle" href="#">
+                                <span class="key">language :</span>
+                                <span class="value">English </span>
+                                <b class="caret"></b>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">English</a></li>
+                                <li><a href="#">French</a></li>
+                                <li><a href="#">German</a></li>
+                            </ul>
+                        </li>
                     </ul>
                 </div>
             </div>
         </div>
-    </div> <!-- End mainmenu area -->
+    </div>
+</div>
+<!-- End Header Area -->
 
-    <div class="product-big-title-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <div class="product-bit-title text-center">
-                        <h2>Shop</h2>
-                    </div>
+<!-- Site Branding -->
+<div class="site-branding-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="logo">
+                    <h1><a href="{% url 'home' %}">e<span>Electronics</span></a></h1>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="shopping-item">
+                    <a href="{% url 'cart_page' %}">Cart - <span class="cart-amunt">${{ cart_total }}</span> <i
+                            class="fa fa-shopping-cart"></i>
+                        <span class="product-count">{{ cart_count }}</span></a>
                 </div>
             </div>
         </div>
     </div>
+</div>
+<!-- End Site Branding -->
 
+<!-- Main Menu -->
+<div class="mainmenu-area">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+        <div class="navbar-collapse collapse">
+            <ul class="nav navbar-nav">
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li class="active"><a href="{% url 'all_product' %}">Products</a></li>
+                <li><a href="{% url 'cart_page' %}">Cart</a></li>
+                <li><a href="{% url 'check_out_page' %}">Checkout</a></li>
+                <li><a href="{% url 'all_category' %}">Category</a></li>
+                <li><a href="{% url 'contact_page' %}">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- End Main Menu -->
 
-    <div class="single-product-area">
-        <div class="zigzag-bottom"></div>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="single-sidebar">
-                        <h2 class="sidebar-title">Search Products</h2>
-                        <form action="">
-                            <input type="text" placeholder="Search products...">
-                            <input type="submit" value="Search">
-                        </form>
-                    </div>
-
-                    <div class="single-sidebar">
-                        <h2 class="sidebar-title">Products</h2>
-                        <div class="thubmnail-recent">
-                            <img src="img/product-thumb-1.jpg" class="recent-thumb" alt="">
-                            <h2><a href="">Sony Smart TV - 2015</a></h2>
-                            <div class="product-sidebar-price">
-                                <ins>$700.00</ins> <del>$800.00</del>
-                            </div>
-                        </div>
-                        <div class="thubmnail-recent">
-                            <img src="img/product-thumb-1.jpg" class="recent-thumb" alt="">
-                            <h2><a href="">Sony Smart TV - 2015</a></h2>
-                            <div class="product-sidebar-price">
-                                <ins>$700.00</ins> <del>$800.00</del>
-                            </div>
-                        </div>
-                        <div class="thubmnail-recent">
-                            <img src="img/product-thumb-1.jpg" class="recent-thumb" alt="">
-                            <h2><a href="">Sony Smart TV - 2015</a></h2>
-                            <div class="product-sidebar-price">
-                                <ins>$700.00</ins> <del>$800.00</del>
-                            </div>
-                        </div>
-                        <div class="thubmnail-recent">
-                            <img src="img/product-thumb-1.jpg" class="recent-thumb" alt="">
-                            <h2><a href="">Sony Smart TV - 2015</a></h2>
-                            <div class="product-sidebar-price">
-                                <ins>$700.00</ins> <del>$800.00</del>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="single-sidebar">
-                        <h2 class="sidebar-title">Recent Posts</h2>
-                        <ul>
-                            <li><a href="">Sony Smart TV - 2015</a></li>
-                            <li><a href="">Sony Smart TV - 2015</a></li>
-                            <li><a href="">Sony Smart TV - 2015</a></li>
-                            <li><a href="">Sony Smart TV - 2015</a></li>
-                            <li><a href="">Sony Smart TV - 2015</a></li>
-                        </ul>
-                    </div>
+<!-- Page Title -->
+<div class="product-big-title-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="product-bit-title text-center">
+                    <h2>Shop</h2>
                 </div>
+            </div>
+        </div>
+    </div>
+</div>
 
-                <div class="col-md-8">
-                    <div class="product-content-right">
-                        <div class="product-breadcroumb">
-                            <a href="">Home</a>
-                            <a href="">Category Name</a>
-                            <a href="">Sony Smart TV - 2015</a>
+<!-- Single Product Area -->
+<div class="single-product-area">
+    <div class="zigzag-bottom"></div>
+    <div class="container">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-md-4">
+                <div class="single-sidebar">
+                    <h2 class="sidebar-title">Random Products</h2>
+                    {% for p in recent_products %}
+                    <div class="thubmnail-recent">
+                        <img src="{{p.Product_Image.url}}" class="recent-thumb" alt="" style="width:100px;height:100px;">
+                        <h2><a href="{% url 'single_product' Product_ID=p.id %}">{{p.Product_Name}}</a></h2>
+                        <div class="product-sidebar-price">
+                            <ins style="font-size:20px;">₹ {{p.Product_Price}}</ins>
                         </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
 
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <div class="product-images">
-                                    <div class="product-main-img">
-                                        <img src="{{product.Product_Image.url}}" style="width=300px;height:300px;"
-                                            alt="">
-                                    </div>
+            <!-- Product Content -->
+            <div class="col-md-8">
+                <div class="product-content-right">
+                    <div class="product-breadcroumb">
+                        <a href="{% url 'home' %}">Home</a>
+                        <a href="{% url 'filtered_product' ctg_name=product.Category_Name %}">{{ product.Category_Name }}</a>
+                        <a href="#">{{ product.Product_Name }}</a>
+                    </div>
 
-                                    <div class="product-gallery">
-                                        <img src="img/product-thumb-1.jpg" alt="">
-                                        <img src="img/product-thumb-2.jpg" alt="">
-                                        <img src="img/product-thumb-3.jpg" alt="">
-                                        <img src="img/product-thumb-4.jpg" alt="">
-                                    </div>
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="product-images">
+                                <div class="product-main-img">
+                                    <img src="{{ product.Product_Image.url }}" alt="{{ product.Product_Name }}">
                                 </div>
-                            </div>
-
-                            <div class="col-sm-6">
-
-                                </div>
-                                {% if request.session.Name %}
-                                <form action="{% url 'save_to_cart' %}" method="post">
-                                    {% csrf_token %}
-                                    <div class="product-inner">
-                                   <div class="form-group">
-                                        <label for="product_name">Product Name</label>
-                                        <input type="text" id="product_name"
-                                               class="form-control"
-                                               value="{{ product.Product_Name }}" name="product_name" required>
-                                    </div>
-
-                                    <div class="form-group">
-                                        <label for="product_description">Product Description</label>
-                                        <textarea id="product_description" name="product_description"
-                                                  class="form-control" rows="4" required>{{ product.Product_Description }}</textarea>
-                                    </div>
-                                    <div class="form-group">
-                                            <label for="price">Price</label>
-                                            <input type="number" class="form-control"  name="price" id="price"
-                                                   value="{{product.Product_Price }}" readonly style="width:200px;">
-
-                                        <div class="form-group">
-                                            <label for="quantity">Quantity</label>
-                                            <input type="number" class="form-control" id="quantity" name="qty"
-                                                       placeholder="Select Quantity" min="1" max="10" required value="1" style="width:200px;">
-                                        </div>
-
-                                        <div class="form-group">
-                                            <label for="total_price">Total</label>
-                                            <input type="text" class="form-control" name="total"
-                                                   id="total_price" placeholder="Total Price" readonly style="width:200px;">
-                                        </div>
-                                            <input type="hidden" name="username" value="{{request.session.Name}}" readonly style="width:200px;">
-
-                                        <div class="form-group">
-                                            <button type="submit" class="btn py-3 px-4" style="background-color: rgb(26, 188, 156); color: white;width:200px;">Add to Cart</button>
-                                        </div>
-
-
-                                        </div>
-                                </form>
-                                {% else %}
-                                <a href="{% url 'sign_up' %}" class="btn btn-success mt-3">Login to Add to Cart</a>
-                                {% endif %}
-
                             </div>
                         </div>
 
+                        <div class="col-sm-6">
+                            {% if request.session.Name %}
+                            <form action="{% url 'save_to_cart' %}" method="post">
+                                {% csrf_token %}
+                                <div class="product-inner">
+                                    <h2 class="product-name">{{ product.Product_Name }}</h2>
+                                    <div class="product-inner-price">
+                                        <ins style="font-size:20px;"> ₹ {{ product.Product_Price }}</ins>
+                                    </div>
 
-                        <div class="related-products-wrapper">
-                            <h2 class="related-products-title">Related Products</h2>
-                            <div class="related-products-carousel">
-                                <div class="single-product">
-                                    <div class="product-f-image">
-                                        <img src="img/product-1.jpg" alt="">
-                                        <div class="product-hover">
-                                            <a href="" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add
-                                                to cart</a>
-                                            <a href="" class="view-details-link"><i class="fa fa-link"></i> See
-                                                details</a>
+                                    <div class="quantity">
+                                        <input type="number" size="4" class="input-text qty text" title="Qty" value="1"
+                                               name="qty" min="1" step="1" id="quantity">
+                                    </div>
+
+                                    <input type="hidden" name="product_name" value="{{ product.Product_Name }}">
+                                    <input type="hidden" name="price" id="price" value="{{ product.Product_Price }}">
+                                    <input type="hidden" name="username" value="{{ request.session.Name }}">
+
+                                    <button class="add_to_cart_button" type="submit">Add to cart</button>
+                                </div>
+                                <br><br>
+                                <div role="tabpanel" class="mt-5">
+                                    <ul class="product-tab" role="tablist">
+                                        <li role="presentation" class="active">
+                                            <a href="#description" aria-controls="description" role="tab"
+                                               data-toggle="tab">Description</a>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content">
+                                        <div role="tabpanel" class="tab-pane fade in active" id="description">
+                                            <h2>Product Description</h2>
+                                            <p>{{ product.Product_Description }}</p>
                                         </div>
                                     </div>
-
-                                    <h2><a href="">Sony Smart TV - 2015</a></h2>
-
-                                    <div class="product-carousel-price">
-                                        <ins>$700.00</ins> <del>$800.00</del>
-                                    </div>
                                 </div>
-                                <div class="single-product">
-                                    <div class="product-f-image">
-                                        <img src="img/product-2.jpg" alt="">
-                                        <div class="product-hover">
-                                            <a href="" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add
-                                                to cart</a>
-                                            <a href="" class="view-details-link"><i class="fa fa-link"></i> See
-                                                details</a>
-                                        </div>
-                                    </div>
-
-                                    <h2><a href="">Apple new mac book 2015 March :P</a></h2>
-                                    <div class="product-carousel-price">
-                                        <ins>$899.00</ins> <del>$999.00</del>
-                                    </div>
-                                </div>
-                                <div class="single-product">
-                                    <div class="product-f-image">
-                                        <img src="img/product-3.jpg" alt="">
-                                        <div class="product-hover">
-                                            <a href="" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add
-                                                to cart</a>
-                                            <a href="" class="view-details-link"><i class="fa fa-link"></i> See
-                                                details</a>
-                                        </div>
-                                    </div>
-
-                                    <h2><a href="">Apple new i phone 6</a></h2>
-
-                                    <div class="product-carousel-price">
-                                        <ins>$400.00</ins> <del>$425.00</del>
-                                    </div>
-                                </div>
-                                <div class="single-product">
-                                    <div class="product-f-image">
-                                        <img src="img/product-4.jpg" alt="">
-                                        <div class="product-hover">
-                                            <a href="" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add
-                                                to cart</a>
-                                            <a href="" class="view-details-link"><i class="fa fa-link"></i> See
-                                                details</a>
-                                        </div>
-                                    </div>
-
-                                    <h2><a href="">Sony playstation microsoft</a></h2>
-
-                                    <div class="product-carousel-price">
-                                        <ins>$200.00</ins> <del>$225.00</del>
-                                    </div>
-                                </div>
-                                <div class="single-product">
-                                    <div class="product-f-image">
-                                        <img src="img/product-5.jpg" alt="">
-                                        <div class="product-hover">
-                                            <a href="" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add
-                                                to cart</a>
-                                            <a href="" class="view-details-link"><i class="fa fa-link"></i> See
-                                                details</a>
-                                        </div>
-                                    </div>
-
-                                    <h2><a href="">Sony Smart Air Condtion</a></h2>
-
-                                    <div class="product-carousel-price">
-                                        <ins>$1200.00</ins> <del>$1355.00</del>
-                                    </div>
-                                </div>
-                                <div class="single-product">
-                                    <div class="product-f-image">
-                                        <img src="img/product-6.jpg" alt="">
-                                        <div class="product-hover">
-                                            <a href="" class="add-to-cart-link"><i class="fa fa-shopping-cart"></i> Add
-                                                to cart</a>
-                                            <a href="" class="view-details-link"><i class="fa fa-link"></i> See
-                                                details</a>
-                                        </div>
-                                    </div>
-
-                                    <h2><a href="">Samsung gallaxy note 4</a></h2>
-
-                                    <div class="product-carousel-price">
-                                        <ins>$400.00</ins>
-                                    </div>
-                                </div>
-                            </div>
+                            </form>
+                            {% else %}
+                            <a href="{% url 'sign_in' %}" class="btn btn-primary">Login to Add to Cart</a>
+                            {% endif %}
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </div>
+</div>
 
-
-    <div class="footer-top-area">
-        <div class="zigzag-bottom"></div>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3 col-sm-6">
-                    <div class="footer-about-us">
-                        <h2>e<span>Electronics</span></h2>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis sunt id doloribus vero
-                            quam laborum quas alias dolores blanditiis iusto consequatur, modi aliquid eveniet eligendi
-                            iure eaque ipsam iste, pariatur omnis sint! Suscipit, debitis, quisquam. Laborum commodi
-                            veritatis magni at?</p>
-                        <div class="footer-social">
-                            <a href="#" target="_blank"><i class="fa fa-facebook"></i></a>
-                            <a href="#" target="_blank"><i class="fa fa-twitter"></i></a>
-                            <a href="#" target="_blank"><i class="fa fa-youtube"></i></a>
-                            <a href="#" target="_blank"><i class="fa fa-linkedin"></i></a>
-                            <a href="#" target="_blank"><i class="fa fa-pinterest"></i></a>
-                        </div>
-                    </div>
+<!-- Footer Top Area -->
+<div class="footer-top-area">
+    <div class="zigzag-bottom"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6">
+                <div class="footer-about-us">
+                    <h2>e<span>Electronics</span></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis sunt id doloribus vero.</p>
                 </div>
+            </div>
 
-                <div class="col-md-3 col-sm-6">
-                    <div class="footer-menu">
-                        <h2 class="footer-wid-title">User Navigation </h2>
-                        <ul>
-                            <li><a href="">My account</a></li>
-                            <li><a href="">Order history</a></li>
-                            <li><a href="">Wishlist</a></li>
-                            <li><a href="">Vendor contact</a></li>
-                            <li><a href="">Front page</a></li>
-                        </ul>
-                    </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="footer-menu">
+                    <h2 class="footer-wid-title">User Navigation</h2>
+                    <ul>
+                        <li><a href="#">My account</a></li>
+                        <li><a href="#">Order history</a></li>
+                    </ul>
                 </div>
+            </div>
 
-                <div class="col-md-3 col-sm-6">
-                    <div class="footer-menu">
-                        <h2 class="footer-wid-title">Categories</h2>
-                        <ul>
-                            <li><a href="">Mobile Phone</a></li>
-                            <li><a href="">Home accesseries</a></li>
-                            <li><a href="">LED TV</a></li>
-                            <li><a href="">Computer</a></li>
-                            <li><a href="">Gadets</a></li>
-                        </ul>
-                    </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="footer-menu">
+                    <h2 class="footer-wid-title">Categories</h2>
+                    <ul>
+                        <li><a href="#">Mobile Phones</a></li>
+                        <li><a href="#">Laptops</a></li>
+                    </ul>
                 </div>
+            </div>
 
-                <div class="col-md-3 col-sm-6">
-                    <div class="footer-newsletter">
-                        <h2 class="footer-wid-title">Newsletter</h2>
-                        <p>Sign up to our newsletter and get exclusive deals you wont find anywhere else straight to
-                            your inbox!</p>
-                        <div class="newsletter-form">
-                            <input type="email" placeholder="Type your email">
-                            <input type="submit" value="Subscribe">
-                        </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="footer-newsletter">
+                    <h2 class="footer-wid-title">Newsletter</h2>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Type your email">
+                        <input type="submit" value="Subscribe">
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <div class="footer-bottom-area">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-8">
-                    <div class="copyright">
-                        <p>&copy; 2015 eElectronics. All Rights Reserved. Coded with <i class="fa fa-heart"></i> by <a
-                                href="http://wpexpand.com" target="_blank">WP Expand</a></p>
-                    </div>
-                </div>
+</div>
 
-                <div class="col-md-4">
-                    <div class="footer-card-icon">
-                        <i class="fa fa-cc-discover"></i>
-                        <i class="fa fa-cc-mastercard"></i>
-                        <i class="fa fa-cc-paypal"></i>
-                        <i class="fa fa-cc-visa"></i>
-                    </div>
+<!-- Footer Bottom Area -->
+<div class="footer-bottom-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <div class="copyright">
+                    <p>&copy; 2025 eElectronics. All Rights Reserved.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="footer-card-icon">
+                    <i class="fa fa-cc-discover"></i>
+                    <i class="fa fa-cc-mastercard"></i>
+                    <i class="fa fa-cc-paypal"></i>
+                    <i class="fa fa-cc-visa"></i>
                 </div>
             </div>
         </div>
     </div>
+</div>
 
-    <!-- Latest jQuery form server -->
-    <script src="https://code.jquery.com/jquery.min.js"></script>
+<!-- Scripts -->
+<script src="https://code.jquery.com/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+<script src="{% static 'web/js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'web/js/jquery.sticky.js' %}"></script>
+<script src="{% static 'web/js/jquery.easing.1.3.min.js' %}"></script>
+<script src="{% static 'web/js/main.js' %}"></script>
 
-    <!-- Bootstrap JS form CDN -->
-    <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
-
-    <!-- jQuery sticky menu -->
-    <script src="{% static 'web/js/owl.carousel.min.js' %}"></script>
-    <script src="{% static 'web/js/jquery.sticky.js' %}"></script>
-
-    <!-- jQuery easing -->
-    <script src="{% static 'web/js/jquery.easing.1.3.min.js' %}"></script>
-
-    <!-- Main Script -->
-    <script src="{% static 'web/js/main.js' %}"></script>
 <script>
-		$(document).ready(function() {
-   			$("#quantity").change(function() {
-				let x = document.getElementById("quantity").value;
-				let y = document.getElementById("price").value;
-				let result = x * y;
-				document.getElementById("total_price").value = result;
-    		});
-		});
+    $(document).ready(function() {
+        $("#quantity").change(function() {
+            let qty = parseInt($("#quantity").val()) || 0;
+            let price = parseFloat($("#price").val()) || 0;
+            $(".product-inner-price ins").text('$' + (qty * price).toFixed(2));
+        });
+    });
+</script>
 
-	</script>
 </body>
-
 </html>
